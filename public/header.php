@@ -25,6 +25,7 @@
                 <?php if (estConnecte() && $_SESSION['role'] == 'gestionnaire') { ?>
                     <li class="nav-item"><a class="nav-link" href="/projet_hsp/public/gestion/gestion.php">Gestion</a></li>
                     <li class="nav-item"><a class="nav-link" href="/projet_hsp/public/gestion/gestionActualites.php">Actualités</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/projet_hsp/public/gestion/gestionHopitaux.php">Hôpitaux</a></li>
                     <li class="nav-item"><a class="nav-link" href="/projet_hsp/public/gestion/gestionEvenements.php">Événements (gestion)</a></li>
                 <?php } ?>
             </ul>
