@@ -1,0 +1,2 @@
+# Interdit l'accès direct par le navigateur à ce dossier (le PHP, lui, peut toujours lire les fichiers).
+Require all denied
