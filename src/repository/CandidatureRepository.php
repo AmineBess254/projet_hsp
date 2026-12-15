@@ -151,6 +151,42 @@ class CandidatureRepository
         return $tabCandidature;
     }
 
+    // ===== NOUVEAU : toutes les candidatures d'UNE PERSONNE (page "mes candidatures") =====
+    public function getCandidaturesParUtilisateur($idUtilisateur)
+    {
+        // Pareil que getCandidaturesParOffre, mais on filtre sur la personne
+        // (on garde aussi les candidatures masquées, pour afficher "Non retenue")
+        $sql = "SELECT * FROM candidature
+                WHERE ref_utilisateur = :ref_utilisateur
+                ORDER BY date_candidature DESC";
+
+        $req = $this->connexionBdd->prepare($sql);
+
+        $req->bindValue(':ref_utilisateur', $idUtilisateur);
+
+        $req->execute();
+
+        $results = $req->fetchAll();
+
+        $tabCandidature = array();
+
+        foreach ($results as $result) {
+
+            $candidature = new Candidature(
+                $result["id_candidature"],
+                $result["motivation"],
+                $result["date_candidature"],
+                $result["statut_candidature"],
+                $result["ref_utilisateur"],
+                $result["ref_offre"]
+            );
+
+            $tabCandidature[] = $candidature;
+        }
+
+        return $tabCandidature;
+    }
+
     public function candidatureExiste($idUtilisateur, $idOffre)
     {
         $sql = "SELECT COUNT(*) FROM candidature

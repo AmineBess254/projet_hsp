@@ -35,6 +35,11 @@ include '../header.php';
         </div>
     <?php }?>
 
+    <!-- AJOUT : bouton "Mes candidatures" pour les étudiants et les médecins -->
+    <?php if (isset($_SESSION['role']) && ($_SESSION['role'] == 'etudiant' || $_SESSION['role'] == 'medecin')) { ?>
+        <a href="/projet_hsp/public/offre/mesCandidatures.php" class="btn btn-outline-primary">Mes candidatures</a>
+    <?php } ?>
+
 </div>
 
 
