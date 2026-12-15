@@ -1,0 +1,2 @@
+# Cache le dépôt git (.git) et la config de l'IDE (.idea) : sinon n'importe qui peut les télécharger.
+RedirectMatch 404 /\.(git|idea)(/|$)

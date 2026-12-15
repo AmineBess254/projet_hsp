@@ -1,0 +1,4 @@
+# Interdit l'accès direct par le navigateur à tout le dossier src (auth.php, bdd, lib, modele, repository...).
+# Le PHP, lui, peut toujours lire ces fichiers avec require_once.
+# Seul src/traitement reste accessible : voir src/traitement/.htaccess
+Require all denied

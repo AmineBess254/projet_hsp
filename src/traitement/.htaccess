@@ -1,0 +1,3 @@
+# Les formulaires du site envoient leurs données ici (action="/projet_hsp/src/traitement/...").
+# On réautorise donc ce dossier, alors que le reste de src est bloqué par src/.htaccess.
+Require all granted
