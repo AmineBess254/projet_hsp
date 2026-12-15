@@ -9,7 +9,7 @@ require_once '../../src/repository/UtilisateursRepository.php';
 
 include '../header.php';
 
-// 1. On récupère l'offre (?id=3)
+// 1. On récupère l'offre ()
 $offreRepository = new OffreRepository();
 $offre = $offreRepository->getOffre($_GET['id']);
 
