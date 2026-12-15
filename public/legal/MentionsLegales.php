@@ -8,9 +8,9 @@
             <h2 class="h5 mt-4">Éditeur du site</h2>
             <p>
                 Plateforme « HSP - Hôpital Sud Paris » (Générale des Hôpitaux).<br>
-                Éditeur : <span class="bg-warning-subtle"></span><br>
-                Adresse : <span class="bg-warning-subtle "></span><br>
-                Contact : <span class="bg-warning-subtle"></span>
+                Éditeur : étudiants de BTS SIO option SLAM<span class="bg-warning-subtle"></span><br>
+                Adresse : 5 avenue du Général de Gaulle, 93440 Dugny<span class="bg-warning-subtle "></span><br>
+                Contact : A.bessaouidi@lprs.fr<span class="bg-warning-subtle"></span>
             </p>
 
             <h2 class="h5 mt-4">Directeur de la publication</h2>
@@ -18,9 +18,9 @@
 
             <h2 class="h5 mt-4">Hébergeur</h2>
             <p>
-                Nom : <span class="bg-warning-subtle "></span><br>
-                Adresse : <span class="bg-warning-subtle "></span><br>
-                Contact : <span class="bg-warning-subtle "></span>
+                Nom : Lycée Robert Schuman<span class="bg-warning-subtle "></span><br>
+                Adresse : 5 avenue du Général de Gaulle, 93440 Dugny.<span class="bg-warning-subtle "></span><br>
+                Contact : A.bessaouidi@lprs.fr<span class="bg-warning-subtle "></span>
             </p>
 
             <h2 class="h5 mt-4">Nature du site</h2>
