@@ -27,7 +27,12 @@ include '../header.php';
     <h1>Offres d'emploi et de stage</h1>
     <?php
     if(isset($_SESSION['role']) && $_SESSION['role'] == 'partenaire'){?>
-        <a href="/projet_hsp/public/offre/ajoutOffre.php" class="btn btn-primary">+ Publier une offre</a>
+        <div>
+            <!-- AJOUT : bouton vers les offres de mon entreprise -->
+            <a href="/projet_hsp/public/offre/offresEntreprise.php" class="btn btn-outline-primary">Offres de mon entreprise</a>
+
+            <a href="/projet_hsp/public/offre/ajoutOffre.php" class="btn btn-primary">+ Publier une offre</a>
+        </div>
     <?php }?>
 
 </div>

@@ -38,6 +38,30 @@ class OffreRepository
         }
         return $tabOffre;
     }
+    // ===== NOUVEAU : les offres de toutes les personnes de MON entreprise =====
+    public function getOffresDeMonEntreprise($idUtilisateur)
+    {
+        // On colle (JOIN) à chaque offre la fiche partenaire de son auteur,
+        // puis on garde seulement les offres dont l'auteur est dans MON entreprise
+        $sql = "SELECT offre.*
+                FROM offre
+                JOIN partenaire ON offre.ref_utilisateur = partenaire.id_utilisateur
+                WHERE partenaire.ref_entreprise = (SELECT ref_entreprise FROM partenaire WHERE id_utilisateur = :id)";
+
+        $req = $this->connexionBdd->prepare($sql);
+        $req->bindValue(':id', $idUtilisateur);
+        $req->execute();
+        $results = $req->fetchAll();
+
+        // Pareil que getAllOffre : on transforme chaque ligne en objet Offre
+        $tabOffre = array();
+        foreach ($results as $result) {
+            $offre = new Offre($result["id_offre"], $result["type_offre"], $result["titre"], $result["date"], $result["description"], $result["missions"], $result["salaire"], $result["etat"], $result["ref_utilisateur"]);
+            $tabOffre[] = $offre;
+        }
+        return $tabOffre;
+    }
+
     // recupere les offres selon la spec
     public function getOffresParType($type)
     {
