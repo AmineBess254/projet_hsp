@@ -1,0 +1,3 @@
+# Interdit l acces a ce dossier depuis le navigateur.
+# Le PHP peut toujours utiliser ces fichiers avec require_once.
+Require all denied
